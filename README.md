@@ -2,12 +2,11 @@
 
 A Vite + React 19 SPA for comparing timezones and dragging a meeting range. URL search params are the source of truth, so a link is a shareable view.
 
-This is a **Vite SPA** (not TanStack Start, not Next.js). App runtime is **Bun**. Node is only documented for tools that still spawn Node (Prisma, Playwright) — this repo does not use those.
+This is a **Vite SPA** (not TanStack Start, not Next.js). Runtime and tooling are **Bun**, a local Node is not needed.
 
 ## Requirements
 
-- [Bun](https://bun.sh) ≥ 1.3.14
-- Optional: Node 24 LTS via `nvm use` (see `.nvmrc`) if you add Prisma or Playwright later
+- [Bun](https://bun.sh), version see `.bun-version`
 
 ## Setup
 
@@ -23,10 +22,10 @@ bun run dev
 | `dev`                     | Vite dev server (`bun --bun`)                            |
 | `build`                   | Production client build                                  |
 | `preview`                 | Preview the production build                             |
-| `type-check`              | `tsc --noEmit` (TypeScript 7)                            |
-| `lint` / `lint-check`     | Oxlint (mutating / CI read-only)                         |
-| `format` / `format-check` | oxfmt (mutating / CI read-only)                          |
-| `test-run`                | Vitest                                                   |
+| `type-check`              | `bun check` (TypeScript 7)                               |
+| `lint` / `lint-check`     | `bun lint` (mutating / CI read-only)                     |
+| `format` / `format-check` | `bun fmt` (mutating / CI read-only)                      |
+| `test-run`                | `bun test`                                               |
 | `knip` / `knip-warn`      | Unused files/deps (strict / advisory)                    |
 | `check`                   | Local verify: type-check, lint, format, tests, knip-warn |
 | `check-ci`                | Read-only CI verify                                      |

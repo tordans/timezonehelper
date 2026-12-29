@@ -1,5 +1,5 @@
 import { create } from 'zustand'
-import { parseRecentZones, rememberRecentZone, RECENT_ZONES_STORAGE_KEY } from '@/lib/recent-zones'
+import { parseRecentZones, RECENT_ZONES_STORAGE_KEY, rememberRecentZone } from '@/lib/recent-zones'
 
 type RecentZonesStore = {
   zones: string[]

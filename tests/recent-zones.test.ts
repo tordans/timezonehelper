@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { parseRecentZones, rememberRecentZone, RECENT_ZONES_CAP } from '@/lib/recent-zones'
+import { parseRecentZones, RECENT_ZONES_CAP, rememberRecentZone } from '@/lib/recent-zones'
 
 const SAMPLE_ZONES = [
   'Europe/Berlin',

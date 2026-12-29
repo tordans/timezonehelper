@@ -1,6 +1,6 @@
 import { HomeIcon, SunIcon, XMarkIcon } from '@heroicons/react/16/solid'
 import { AnimatePresence } from 'motion/react'
-import { Fragment, useEffect, useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
+import { Fragment, type PointerEvent, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Badge } from '@/components/catalyst/badge'
 import { Button } from '@/components/catalyst/button'
 import { MotionDiv } from '@/components/shared/motion'
@@ -30,7 +30,7 @@ import {
   zoneDeltaHours,
 } from '@/lib/time'
 import { getZoneMeta } from '@/lib/zone-meta'
-import { useDragState, useAutoAddedZone, useNowTimestamp, useUiActions } from '@/state/ui-store'
+import { useAutoAddedZone, useDragState, useNowTimestamp, useUiActions } from '@/state/ui-store'
 
 const SLOT_STEP = 60
 const MAX_MINUTE = 24 * 60 - 5

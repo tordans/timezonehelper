@@ -1,12 +1,12 @@
 import { MagnifyingGlassIcon } from '@heroicons/react/16/solid'
 import { AnimatePresence } from 'motion/react'
 import {
-  useEffect,
-  useRef,
-  useState,
   type FocusEvent,
   type KeyboardEvent,
   type PointerEvent,
+  useEffect,
+  useRef,
+  useState,
 } from 'react'
 import { Input, InputGroup } from '@/components/catalyst/input'
 import { MotionDiv, MotionLi, MotionUl } from '@/components/shared/motion'
